@@ -1,5 +1,6 @@
 /*
  * YouTube bulk unlike (v2)
+ * By The ZRedliner
  * 1. Open https://www.youtube.com/playlist?list=LL (UI language: English)
  * 2. DevTools > Console, paste this whole file, press Enter
  * 3. Load all > Export CSV > Select all, or tick / shift-click a range > Unlike

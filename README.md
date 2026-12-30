@@ -2,6 +2,8 @@
 
 Two browser console scripts for cleaning up a YouTube account. You pick items from a list, and the script clicks through YouTube's own buttons for each one.
 
+Made by **The ZRedliner** ([YouTube](https://www.youtube.com/@TheZRedliner)).
+
 | Script | What it does | Run it on |
 | --- | --- | --- |
 | [`yt-bulk-unsubscribe.js`](yt-bulk-unsubscribe.js) | Unsubscribes from many channels | <https://www.youtube.com/feed/channels> |
